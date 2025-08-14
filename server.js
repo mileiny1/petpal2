@@ -1,4 +1,3 @@
-// Importing required modules
 const dotenv = require('dotenv');
 dotenv.config();
 const express = require('express');
@@ -76,6 +75,6 @@ app.use("/appoitment", (req, res, next) => {
 
 
   //server connection port
-app.listen(port, () => {
-    console.log(`The express app is ready on port ${port}!`);
-  });
+//app.listen(port, () => {
+    //console.log(`The express app is ready on port ${port}!`);
+  //});
